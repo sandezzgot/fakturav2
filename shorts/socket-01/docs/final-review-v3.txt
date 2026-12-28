@@ -1,0 +1,20 @@
+Independent revision review v3 — 2026-12-28
+Scope: requested centered text inside rectangular animated-current diagram plus diagram arrival/action SFX. Supplements final-review.txt and final-review-v2.txt; unchanged material and their limitations carry forward.
+
+P4/F1/Q9 ✓ Circuit is the rectangular loop matching requested object. Actual final frame212 and end frame286 show ЧЕРЕЗ ТЕЛО centered inside loop, clear of right-side person and orange/gray path. Source foreignObject400×200 has center510,550, equal to contour center (x190–830,y250–850). Preflight158/212/280 also inspected.
+V1/Q11 ✓ Text styling remains Manrope, graphite/orange, legible at same size; no new box or stroke.
+B1/B2/P1 ✓ Actual final frame286→287 cut inspected: expected transition from circuit to nerve/mascot scene, no corrupted splice. Prior centered warning retained at final frame936. Total1142frames/38.066667s unchanged.
+A2/S2 ✓ Nine newly declared SFX cues: diagram arrival158/291/733; circuit packet186/209/232; heart expansion472/507/542. Cue table includes target peaks, source peak delays and placement times. Heart scale source peaks near9,44,79 local frames align with assigned heartbeats.
+A5/S4 ✓ Snap≈0.209s and heartbeat≈0.251s are short local premixed assets; no long sample tail.
+A10 ✓ New files' manifest records Freesound pages, authors, exact CC0-1.0 URLs, download-kind MP3 preview HQ, SHA256 and analysis. Snap fs388958 jackieAZ; heartbeat fs784658 music_is_wiggly_air. Heartbeat description identifies contact-mic recording; no sound-timbre listening claim.
+A1/A6 technical ~ verification-v3 documents all nine added delta signals versus old mix, arrivals≈−18.5dBFS, packet accents≈−23dBFS, heartbeats≈−18dBFS. They are present as measured added signal. Perceptual audibility against voice/music has not been auditioned and is not certified.
+A1 technical ✓ Decoded final peak−4.315dBFS/RMS−21.547 in verification-v3; no clipping indicated. Same-episode music v2 correctly retained; recorded voice/music WAV unchanged proof supplied by producer.
+A8 ✓ Independently fully decoded both faktura-socket-v3.mp4 and faktura-socket-v3-no-music.mp4. Independent video stream SHA256 match e0fe33028de83163dc529e92ac2ce30aec060c16cee46e113f84e9d5d32086fa. No-music version retains all SFX/voice as documented.
+A9 ~ Three recorded output offset probes0s; no perceptual sync/listening claim.
+Q technical/P1 ✓ Both actual final files decode without error. H2641080×1920/30fps,AAC48k stereo,38.066667s/1142frames.
+P3 ✓ User's text correction applied to rectangular circuit, not heartbeat trace; Sound music unchanged because this is same episode revision.
+R1–R4/Q1–Q8/Q10/S1/S3/S5/C1–C3/P2/P4 — Prior review findings apply to unchanged material. Nerve-footer readability and inset closeup crop remain advisory; exact Gallery fidelity remains unverifiable.
+
+Must fix: none identified in revised visual/container/two-version-delivery checks.
+Cannot verify: listening-dependent SFX audibility/timbre, pronunciation and artistic mix balance. Added-signal measurements are not a listening assessment.
+Conclusion: requested text centering passes in actual final; nine new diagram SFX are technically present with documented sources/cues; both delivery variants pass within stated listening limitations.

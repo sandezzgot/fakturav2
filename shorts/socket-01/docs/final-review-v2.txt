@@ -1,0 +1,20 @@
+Independent revision review v2 — 2026-12-28
+Scope: user requested warning sign centered on outlet and a NEW background MUSIC track, plus different music for future shorts. This report supplements final-review.txt; unchanged content/style/mascot/emotion/educational-source findings and stated listening/reference limitations remain applicable.
+
+P4 ✓ User correction implemented: source RoomCamera.ts projects shared SOCKET_WORLD_POSITION through the same Scene6 orthographic camera used for rendering. Visual backgrounds and approved voice/style retained.
+F1/V1/Q9 ✓ Actual final decoded stills882/936/1008 show warning circle centered around outlet face during zoom. Center x337.25→333.76→329.72 and y937.31→937.61→937.95, size275.20→279.95→285.43 follow shared camera. Circle remains centered relative to outlet, rather than a fixed screen point.
+B1/B2 ✓ Actual v2 frames858,882,936,1008,1014,1015 inspected. Warning scene enters cleanly, zoom progression coherent, expected cut to smiling CTA scene at1015; no corrupted splice/extra frame observed. Total1142frames/38.066667s remains unchanged.
+V1/V3 ✓ Gray/orange palette, Manrope, approved boy identity and uncluttered word captions retained in inspected revised frames.
+A1 ✓ NEW original Sound WAV differs from elevator track: independently calculated SHA256 ec99b9cbc533dc0723be9ae453a700d099fd7975a34610bc990c3d449739bec6 versus old da0dfde137fff5f48dd70345d677428b96d9df40af6f385815bf77523726f82c. Music-ledger directions record chamber-cinematic96BPM versus prior electronic104BPM; exact perceived musical difference/timbre not auditioned.
+A1 technical ✓ verification-v2.json: decoded final peak−4.37dBFS/RMS−21.58, no clipping indicated. Music limiter−13dBFS declared. Voice/SFX source unchanged documented; no independent listening claim.
+A8 ✓ Both faktura-socket-v2.mp4 and faktura-socket-v2-no-music.mp4 independently fully decoded successfully. Independent video stream SHA256 match: f5e9641af15384524353b717f28e507371c4373e93c67bd9709a2bbeded5c3d5. Thus identical picture across the two versions.
+A9 ~ verification-v2 reports three decoded audio timing offset probes at0s; no perceptual audio-sync claim.
+A2/A6/A7 ? Audibility, pronunciation, timbre and artistic voice/music balance remain unverified without listening, as explicitly recorded.
+Q technical/P1 ✓ Independently decoded both actual final MP4s using FFmpeg;1080×1920 H264/30fps, AAC48k stereo,38.066667s. Inspected delivered revised frames and adjacent joins.
+P3 ✓ Request interpreted as audio-background change. AGENTS.md and BRAND.md explicitly record different musical track for every future short; music ledger records used tracks.
+R1–R4/Q1–Q8/Q10–Q11/S1–S5/C1–C3/P2/P4 — Original review findings carry forward for unchanged material. Small nerve footer and inset closeup crop remain advisory, not introduced by revision. Exact Gallery variant fidelity remains unverifiable and is not claimed.
+
+Must fix: none identified in revised visual/container/two-version-delivery checks.
+Suggested optimization: same prior nerve-footer readability/inset framing advisories if future editing warrants it.
+Cannot verify: listening-dependent sound quality, exact Gallery reference fidelity, complete reused-SFX provenance chain.
+Conclusion: requested centering revision passes in actual final frames through zoom; new music source and persistent future-music rule verified; codec and both delivery variants pass technical checks within the stated limitations.

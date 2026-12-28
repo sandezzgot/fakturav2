@@ -1,0 +1,1414 @@
+{
+  "fps": 30,
+  "duration": 1142,
+  "shots": [
+    {
+      "id": 0,
+      "from": 0,
+      "duration": 138,
+      "speechStart": 0.22,
+      "speechDuration": 3.9024036281179137,
+      "text": "Почему розетка может остановить сердце? Снаружи ведь это просто пластик.",
+      "captions": [
+        {
+          "text": "Почему",
+          "startMs": 220,
+          "endMs": 580,
+          "timestampMs": 400,
+          "confidence": 1.0
+        },
+        {
+          "text": " розетка",
+          "startMs": 580,
+          "endMs": 970,
+          "timestampMs": 775,
+          "confidence": 1.0
+        },
+        {
+          "text": " может",
+          "startMs": 970,
+          "endMs": 1240,
+          "timestampMs": 1105,
+          "confidence": 1.0
+        },
+        {
+          "text": " остановить",
+          "startMs": 1240,
+          "endMs": 1690,
+          "timestampMs": 1465,
+          "confidence": 1.0
+        },
+        {
+          "text": " сердце?",
+          "startMs": 1690,
+          "endMs": 2170,
+          "timestampMs": 1930,
+          "confidence": 1.0
+        },
+        {
+          "text": " Снаружи",
+          "startMs": 2290,
+          "endMs": 2710,
+          "timestampMs": 2500,
+          "confidence": 1.0
+        },
+        {
+          "text": " ведь",
+          "startMs": 2710,
+          "endMs": 2920,
+          "timestampMs": 2815,
+          "confidence": 1.0
+        },
+        {
+          "text": " это",
+          "startMs": 2920,
+          "endMs": 3100,
+          "timestampMs": 3010,
+          "confidence": 1.0
+        },
+        {
+          "text": " просто",
+          "startMs": 3100,
+          "endMs": 3490,
+          "timestampMs": 3295,
+          "confidence": 1.0
+        },
+        {
+          "text": " пластик.",
+          "startMs": 3490,
+          "endMs": 4060,
+          "timestampMs": 3775,
+          "confidence": 1.0
+        }
+      ],
+      "pages": [
+        {
+          "words": [
+            {
+              "text": "Почему",
+              "startMs": 220,
+              "endMs": 580,
+              "timestampMs": 400,
+              "confidence": 1.0
+            },
+            {
+              "text": " розетка",
+              "startMs": 580,
+              "endMs": 970,
+              "timestampMs": 775,
+              "confidence": 1.0
+            },
+            {
+              "text": " может",
+              "startMs": 970,
+              "endMs": 1240,
+              "timestampMs": 1105,
+              "confidence": 1.0
+            }
+          ],
+          "startMs": 220,
+          "endMs": 1240
+        },
+        {
+          "words": [
+            {
+              "text": " остановить",
+              "startMs": 1240,
+              "endMs": 1690,
+              "timestampMs": 1465,
+              "confidence": 1.0
+            },
+            {
+              "text": " сердце?",
+              "startMs": 1690,
+              "endMs": 2170,
+              "timestampMs": 1930,
+              "confidence": 1.0
+            }
+          ],
+          "startMs": 1240,
+          "endMs": 2290
+        },
+        {
+          "words": [
+            {
+              "text": " Снаружи",
+              "startMs": 2290,
+              "endMs": 2710,
+              "timestampMs": 2500,
+              "confidence": 1.0
+            },
+            {
+              "text": " ведь",
+              "startMs": 2710,
+              "endMs": 2920,
+              "timestampMs": 2815,
+              "confidence": 1.0
+            },
+            {
+              "text": " это",
+              "startMs": 2920,
+              "endMs": 3100,
+              "timestampMs": 3010,
+              "confidence": 1.0
+            }
+          ],
+          "startMs": 2290,
+          "endMs": 3100
+        },
+        {
+          "words": [
+            {
+              "text": " просто",
+              "startMs": 3100,
+              "endMs": 3490,
+              "timestampMs": 3295,
+              "confidence": 1.0
+            },
+            {
+              "text": " пластик.",
+              "startMs": 3490,
+              "endMs": 4060,
+              "timestampMs": 3775,
+              "confidence": 1.0
+            }
+          ],
+          "startMs": 3100,
+          "endMs": 4210
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "from": 138,
+      "duration": 149,
+      "speechStart": 0.22,
+      "speechDuration": 4.286621315192744,
+      "text": "Опасность возникает, когда электрический ток получает путь через тело человека.",
+      "captions": [
+        {
+          "text": "Опасность",
+          "startMs": 220,
+          "endMs": 730,
+          "timestampMs": 475,
+          "confidence": 1.0
+        },
+        {
+          "text": " возникает,",
+          "startMs": 730,
+          "endMs": 1300,
+          "timestampMs": 1015,
+          "confidence": 1.0
+        },
+        {
+          "text": " когда",
+          "startMs": 1360,
+          "endMs": 1690,
+          "timestampMs": 1525,
+          "confidence": 1.0
+        },
+        {
+          "text": " электрический",
+          "startMs": 1690,
+          "endMs": 2350,
+          "timestampMs": 2020,
+          "confidence": 1.0
+        },
+        {
+          "text": " ток",
+          "startMs": 2350,
+          "endMs": 2590,
+          "timestampMs": 2470,
+          "confidence": 1.0
+        },
+        {
+          "text": " получает",
+          "startMs": 2590,
+          "endMs": 3100,
+          "timestampMs": 2845,
+          "confidence": 1.0
+        },
+        {
+          "text": " путь",
+          "startMs": 3130,
+          "endMs": 3310,
+          "timestampMs": 3220,
+          "confidence": 1.0
+        },
+        {
+          "text": " через",
+          "startMs": 3310,
+          "endMs": 3580,
+          "timestampMs": 3445,
+          "confidence": 1.0
+        },
+        {
+          "text": " тело",
+          "startMs": 3580,
+          "endMs": 3820,
+          "timestampMs": 3700,
+          "confidence": 1.0
+        },
+        {
+          "text": " человека.",
+          "startMs": 3820,
+          "endMs": 4450,
+          "timestampMs": 4135,
+          "confidence": 1.0
+        }
+      ],
+      "pages": [
+        {
+          "words": [
+            {
+              "text": "Опасность",
+              "startMs": 220,
+              "endMs": 730,
+              "timestampMs": 475,
+              "confidence": 1.0
+            },
+            {
+              "text": " возникает,",
+              "startMs": 730,
+              "endMs": 1300,
+              "timestampMs": 1015,
+              "confidence": 1.0
+            },
+            {
+              "text": " когда",
+              "startMs": 1360,
+              "endMs": 1690,
+              "timestampMs": 1525,
+              "confidence": 1.0
+            },
+            {
+              "text": " электрический",
+              "startMs": 1690,
+              "endMs": 2350,
+              "timestampMs": 2020,
+              "confidence": 1.0
+            }
+          ],
+          "startMs": 220,
+          "endMs": 2350
+        },
+        {
+          "words": [
+            {
+              "text": " ток",
+              "startMs": 2350,
+              "endMs": 2590,
+              "timestampMs": 2470,
+              "confidence": 1.0
+            },
+            {
+              "text": " получает",
+              "startMs": 2590,
+              "endMs": 3100,
+              "timestampMs": 2845,
+              "confidence": 1.0
+            },
+            {
+              "text": " путь",
+              "startMs": 3130,
+              "endMs": 3310,
+              "timestampMs": 3220,
+              "confidence": 1.0
+            },
+            {
+              "text": " через",
+              "startMs": 3310,
+              "endMs": 3580,
+              "timestampMs": 3445,
+              "confidence": 1.0
+            }
+          ],
+          "startMs": 2350,
+          "endMs": 3580
+        },
+        {
+          "words": [
+            {
+              "text": " тело",
+              "startMs": 3580,
+              "endMs": 3820,
+              "timestampMs": 3700,
+              "confidence": 1.0
+            },
+            {
+              "text": " человека.",
+              "startMs": 3820,
+              "endMs": 4450,
+              "timestampMs": 4135,
+              "confidence": 1.0
+            }
+          ],
+          "startMs": 3580,
+          "endMs": 4600
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "from": 287,
+      "duration": 176,
+      "speechStart": 0.22,
+      "speechDuration": 5.196281179138322,
+      "text": "Нервы и мышцы сами работают с электрическими сигналами. Внешний ток вмешивается в эту систему.",
+      "captions": [
+        {
+          "text": "Нервы",
+          "startMs": 220,
+          "endMs": 580,
+          "timestampMs": 400,
+          "confidence": 1.0
+        },
+        {
+          "text": " и",
+          "startMs": 580,
+          "endMs": 700,
+          "timestampMs": 640,
+          "confidence": 1.0
+        },
+        {
+          "text": " мышцы",
+          "startMs": 700,
+          "endMs": 1000,
+          "timestampMs": 850,
+          "confidence": 1.0
+        },
+        {
+          "text": " сами",
+          "startMs": 1030,
+          "endMs": 1360,
+          "timestampMs": 1195,
+          "confidence": 1.0
+        },
+        {
+          "text": " работают",
+          "startMs": 1360,
+          "endMs": 1840,
+          "timestampMs": 1600,
+          "confidence": 1.0
+        },
+        {
+          "text": " с",
+          "startMs": 1840,
+          "endMs": 1870,
+          "timestampMs": 1855,
+          "confidence": 1.0
+        },
+        {
+          "text": " электрическими",
+          "startMs": 1870,
+          "endMs": 2620,
+          "timestampMs": 2245,
+          "confidence": 1.0
+        },
+        {
+          "text": " сигналами.",
+          "startMs": 2620,
+          "endMs": 3220,
+          "timestampMs": 2920,
+          "confidence": 1.0
+        },
+        {
+          "text": " Внешний",
+          "startMs": 3370,
+          "endMs": 3760,
+          "timestampMs": 3565,
+          "confidence": 1.0
+        },
+        {
+          "text": " ток",
+          "startMs": 3760,
+          "endMs": 4000,
+          "timestampMs": 3880,
+          "confidence": 1.0
+        },
+        {
+          "text": " вмешивается",
+          "startMs": 4000,
+          "endMs": 4570,
+          "timestampMs": 4285,
+          "confidence": 1.0
+        },
+        {
+          "text": " в",
+          "startMs": 4570,
+          "endMs": 4630,
+          "timestampMs": 4600,
+          "confidence": 1.0
+        },
+        {
+          "text": " эту",
+          "startMs": 4630,
+          "endMs": 4780,
+          "timestampMs": 4705,
+          "confidence": 1.0
+        },
+        {
+          "text": " систему.",
+          "startMs": 4780,
+          "endMs": 5350,
+          "timestampMs": 5065,
+          "confidence": 1.0
+        }
+      ],
+      "pages": [
+        {
+          "words": [
+            {
+              "text": "Нервы",
+              "startMs": 220,
+              "endMs": 580,
+              "timestampMs": 400,
+              "confidence": 1.0
+            },
+            {
+              "text": " и",
+              "startMs": 580,
+              "endMs": 700,
+              "timestampMs": 640,
+              "confidence": 1.0
+            },
+            {
+              "text": " мышцы",
+              "startMs": 700,
+              "endMs": 1000,
+              "timestampMs": 850,
+              "confidence": 1.0
+            },
+            {
+              "text": " сами",
+              "startMs": 1030,
+              "endMs": 1360,
+              "timestampMs": 1195,
+              "confidence": 1.0
+            }
+          ],
+          "startMs": 220,
+          "endMs": 1360
+        },
+        {
+          "words": [
+            {
+              "text": " работают",
+              "startMs": 1360,
+              "endMs": 1840,
+              "timestampMs": 1600,
+              "confidence": 1.0
+            },
+            {
+              "text": " с",
+              "startMs": 1840,
+              "endMs": 1870,
+              "timestampMs": 1855,
+              "confidence": 1.0
+            },
+            {
+              "text": " электрическими",
+              "startMs": 1870,
+              "endMs": 2620,
+              "timestampMs": 2245,
+              "confidence": 1.0
+            },
+            {
+              "text": " сигналами.",
+              "startMs": 2620,
+              "endMs": 3220,
+              "timestampMs": 2920,
+              "confidence": 1.0
+            }
+          ],
+          "startMs": 1360,
+          "endMs": 3370
+        },
+        {
+          "words": [
+            {
+              "text": " Внешний",
+              "startMs": 3370,
+              "endMs": 3760,
+              "timestampMs": 3565,
+              "confidence": 1.0
+            },
+            {
+              "text": " ток",
+              "startMs": 3760,
+              "endMs": 4000,
+              "timestampMs": 3880,
+              "confidence": 1.0
+            },
+            {
+              "text": " вмешивается",
+              "startMs": 4000,
+              "endMs": 4570,
+              "timestampMs": 4285,
+              "confidence": 1.0
+            }
+          ],
+          "startMs": 3370,
+          "endMs": 4570
+        },
+        {
+          "words": [
+            {
+              "text": " в",
+              "startMs": 4570,
+              "endMs": 4630,
+              "timestampMs": 4600,
+              "confidence": 1.0
+            },
+            {
+              "text": " эту",
+              "startMs": 4630,
+              "endMs": 4780,
+              "timestampMs": 4705,
+              "confidence": 1.0
+            },
+            {
+              "text": " систему.",
+              "startMs": 4780,
+              "endMs": 5350,
+              "timestampMs": 5065,
+              "confidence": 1.0
+            }
+          ],
+          "startMs": 4570,
+          "endMs": 5500
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "from": 463,
+      "duration": 114,
+      "speechStart": 0.22,
+      "speechDuration": 2.111519274376417,
+      "text": "Он может нарушить дыхание и ритм сердца.",
+      "captions": [
+        {
+          "text": "Он",
+          "startMs": 220,
+          "endMs": 280,
+          "timestampMs": 250,
+          "confidence": null
+        },
+        {
+          "text": " может",
+          "startMs": 279,
+          "endMs": 610,
+          "timestampMs": 444,
+          "confidence": 1.0
+        },
+        {
+          "text": " нарушить",
+          "startMs": 610,
+          "endMs": 1000,
+          "timestampMs": 805,
+          "confidence": 1.0
+        },
+        {
+          "text": " дыхание",
+          "startMs": 1000,
+          "endMs": 1420,
+          "timestampMs": 1210,
+          "confidence": 1.0
+        },
+        {
+          "text": " и",
+          "startMs": 1420,
+          "endMs": 1540,
+          "timestampMs": 1480,
+          "confidence": 1.0
+        },
+        {
+          "text": " ритм",
+          "startMs": 1540,
+          "endMs": 1810,
+          "timestampMs": 1675,
+          "confidence": 1.0
+        },
+        {
+          "text": " сердца.",
+          "startMs": 1810,
+          "endMs": 2230,
+          "timestampMs": 2020,
+          "confidence": 1.0
+        }
+      ],
+      "pages": [
+        {
+          "words": [
+            {
+              "text": "Он",
+              "startMs": 220,
+              "endMs": 280,
+              "timestampMs": 250,
+              "confidence": null
+            },
+            {
+              "text": " может",
+              "startMs": 279,
+              "endMs": 610,
+              "timestampMs": 444,
+              "confidence": 1.0
+            },
+            {
+              "text": " нарушить",
+              "startMs": 610,
+              "endMs": 1000,
+              "timestampMs": 805,
+              "confidence": 1.0
+            },
+            {
+              "text": " дыхание",
+              "startMs": 1000,
+              "endMs": 1420,
+              "timestampMs": 1210,
+              "confidence": 1.0
+            }
+          ],
+          "startMs": 220,
+          "endMs": 1420
+        },
+        {
+          "words": [
+            {
+              "text": " и",
+              "startMs": 1420,
+              "endMs": 1540,
+              "timestampMs": 1480,
+              "confidence": 1.0
+            },
+            {
+              "text": " ритм",
+              "startMs": 1540,
+              "endMs": 1810,
+              "timestampMs": 1675,
+              "confidence": 1.0
+            },
+            {
+              "text": " сердца.",
+              "startMs": 1810,
+              "endMs": 2230,
+              "timestampMs": 2020,
+              "confidence": 1.0
+            }
+          ],
+          "startMs": 1420,
+          "endMs": 2380
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "from": 577,
+      "duration": 136,
+      "speechStart": 0.22,
+      "speechDuration": 3.8322902494331066,
+      "text": "А сильное сокращение мышц иногда не даёт человеку отпустить источник тока.",
+      "captions": [
+        {
+          "text": "А",
+          "startMs": 220,
+          "endMs": 280,
+          "timestampMs": 250,
+          "confidence": null
+        },
+        {
+          "text": " сильное",
+          "startMs": 280,
+          "endMs": 580,
+          "timestampMs": 430,
+          "confidence": 1.0
+        },
+        {
+          "text": " сокращение",
+          "startMs": 580,
+          "endMs": 1150,
+          "timestampMs": 865,
+          "confidence": 1.0
+        },
+        {
+          "text": " мышц",
+          "startMs": 1150,
+          "endMs": 1420,
+          "timestampMs": 1285,
+          "confidence": 1.0
+        },
+        {
+          "text": " иногда",
+          "startMs": 1420,
+          "endMs": 1780,
+          "timestampMs": 1600,
+          "confidence": 1.0
+        },
+        {
+          "text": " не",
+          "startMs": 1780,
+          "endMs": 1900,
+          "timestampMs": 1840,
+          "confidence": 1.0
+        },
+        {
+          "text": " даёт",
+          "startMs": 1900,
+          "endMs": 2170,
+          "timestampMs": 2035,
+          "confidence": 1.0
+        },
+        {
+          "text": " человеку",
+          "startMs": 2170,
+          "endMs": 2710,
+          "timestampMs": 2440,
+          "confidence": 1.0
+        },
+        {
+          "text": " отпустить",
+          "startMs": 2710,
+          "endMs": 3130,
+          "timestampMs": 2920,
+          "confidence": 1.0
+        },
+        {
+          "text": " источник",
+          "startMs": 3130,
+          "endMs": 3640,
+          "timestampMs": 3385,
+          "confidence": 1.0
+        },
+        {
+          "text": " тока.",
+          "startMs": 3640,
+          "endMs": 3970,
+          "timestampMs": 3805,
+          "confidence": 1.0
+        }
+      ],
+      "pages": [
+        {
+          "words": [
+            {
+              "text": "А",
+              "startMs": 220,
+              "endMs": 280,
+              "timestampMs": 250,
+              "confidence": null
+            },
+            {
+              "text": " сильное",
+              "startMs": 280,
+              "endMs": 580,
+              "timestampMs": 430,
+              "confidence": 1.0
+            },
+            {
+              "text": " сокращение",
+              "startMs": 580,
+              "endMs": 1150,
+              "timestampMs": 865,
+              "confidence": 1.0
+            },
+            {
+              "text": " мышц",
+              "startMs": 1150,
+              "endMs": 1420,
+              "timestampMs": 1285,
+              "confidence": 1.0
+            }
+          ],
+          "startMs": 220,
+          "endMs": 1420
+        },
+        {
+          "words": [
+            {
+              "text": " иногда",
+              "startMs": 1420,
+              "endMs": 1780,
+              "timestampMs": 1600,
+              "confidence": 1.0
+            },
+            {
+              "text": " не",
+              "startMs": 1780,
+              "endMs": 1900,
+              "timestampMs": 1840,
+              "confidence": 1.0
+            },
+            {
+              "text": " даёт",
+              "startMs": 1900,
+              "endMs": 2170,
+              "timestampMs": 2035,
+              "confidence": 1.0
+            },
+            {
+              "text": " человеку",
+              "startMs": 2170,
+              "endMs": 2710,
+              "timestampMs": 2440,
+              "confidence": 1.0
+            }
+          ],
+          "startMs": 1420,
+          "endMs": 2710
+        },
+        {
+          "words": [
+            {
+              "text": " отпустить",
+              "startMs": 2710,
+              "endMs": 3130,
+              "timestampMs": 2920,
+              "confidence": 1.0
+            },
+            {
+              "text": " источник",
+              "startMs": 3130,
+              "endMs": 3640,
+              "timestampMs": 3385,
+              "confidence": 1.0
+            },
+            {
+              "text": " тока.",
+              "startMs": 3640,
+              "endMs": 3970,
+              "timestampMs": 3805,
+              "confidence": 1.0
+            }
+          ],
+          "startMs": 2710,
+          "endMs": 4120
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "from": 713,
+      "duration": 145,
+      "speechStart": 0.22,
+      "speechDuration": 4.132290249433106,
+      "text": "Влажная кожа повышает риск: её сопротивление прохождению тока становится ниже.",
+      "captions": [
+        {
+          "text": "Влажная",
+          "startMs": 220,
+          "endMs": 610,
+          "timestampMs": 415,
+          "confidence": 1.0
+        },
+        {
+          "text": " кожа",
+          "startMs": 610,
+          "endMs": 880,
+          "timestampMs": 745,
+          "confidence": 1.0
+        },
+        {
+          "text": " повышает",
+          "startMs": 910,
+          "endMs": 1420,
+          "timestampMs": 1165,
+          "confidence": 1.0
+        },
+        {
+          "text": " риск:",
+          "startMs": 1420,
+          "endMs": 1720,
+          "timestampMs": 1570,
+          "confidence": 1.0
+        },
+        {
+          "text": " её",
+          "startMs": 1720,
+          "endMs": 1900,
+          "timestampMs": 1810,
+          "confidence": 1.0
+        },
+        {
+          "text": " сопротивление",
+          "startMs": 1900,
+          "endMs": 2560,
+          "timestampMs": 2230,
+          "confidence": 1.0
+        },
+        {
+          "text": " прохождению",
+          "startMs": 2560,
+          "endMs": 3130,
+          "timestampMs": 2845,
+          "confidence": 1.0
+        },
+        {
+          "text": " тока",
+          "startMs": 3130,
+          "endMs": 3400,
+          "timestampMs": 3265,
+          "confidence": 1.0
+        },
+        {
+          "text": " становится",
+          "startMs": 3400,
+          "endMs": 3940,
+          "timestampMs": 3670,
+          "confidence": 1.0
+        },
+        {
+          "text": " ниже.",
+          "startMs": 3940,
+          "endMs": 4240,
+          "timestampMs": 4090,
+          "confidence": 1.0
+        }
+      ],
+      "pages": [
+        {
+          "words": [
+            {
+              "text": "Влажная",
+              "startMs": 220,
+              "endMs": 610,
+              "timestampMs": 415,
+              "confidence": 1.0
+            },
+            {
+              "text": " кожа",
+              "startMs": 610,
+              "endMs": 880,
+              "timestampMs": 745,
+              "confidence": 1.0
+            },
+            {
+              "text": " повышает",
+              "startMs": 910,
+              "endMs": 1420,
+              "timestampMs": 1165,
+              "confidence": 1.0
+            },
+            {
+              "text": " риск:",
+              "startMs": 1420,
+              "endMs": 1720,
+              "timestampMs": 1570,
+              "confidence": 1.0
+            }
+          ],
+          "startMs": 220,
+          "endMs": 1720
+        },
+        {
+          "words": [
+            {
+              "text": " её",
+              "startMs": 1720,
+              "endMs": 1900,
+              "timestampMs": 1810,
+              "confidence": 1.0
+            },
+            {
+              "text": " сопротивление",
+              "startMs": 1900,
+              "endMs": 2560,
+              "timestampMs": 2230,
+              "confidence": 1.0
+            },
+            {
+              "text": " прохождению",
+              "startMs": 2560,
+              "endMs": 3130,
+              "timestampMs": 2845,
+              "confidence": 1.0
+            },
+            {
+              "text": " тока",
+              "startMs": 3130,
+              "endMs": 3400,
+              "timestampMs": 3265,
+              "confidence": 1.0
+            }
+          ],
+          "startMs": 1720,
+          "endMs": 3400
+        },
+        {
+          "words": [
+            {
+              "text": " становится",
+              "startMs": 3400,
+              "endMs": 3940,
+              "timestampMs": 3670,
+              "confidence": 1.0
+            },
+            {
+              "text": " ниже.",
+              "startMs": 3940,
+              "endMs": 4240,
+              "timestampMs": 4090,
+              "confidence": 1.0
+            }
+          ],
+          "startMs": 3400,
+          "endMs": 4390
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "from": 858,
+      "duration": 157,
+      "speechStart": 0.22,
+      "speechDuration": 4.548072562358277,
+      "text": "Поэтому не лезь в розетку пальцами или предметами. И не проверяй электричество на себе.",
+      "captions": [
+        {
+          "text": "Поэтому",
+          "startMs": 220,
+          "endMs": 640,
+          "timestampMs": 430,
+          "confidence": 1.0
+        },
+        {
+          "text": " не",
+          "startMs": 640,
+          "endMs": 730,
+          "timestampMs": 685,
+          "confidence": 1.0
+        },
+        {
+          "text": " лезь",
+          "startMs": 730,
+          "endMs": 940,
+          "timestampMs": 835,
+          "confidence": 1.0
+        },
+        {
+          "text": " в",
+          "startMs": 940,
+          "endMs": 970,
+          "timestampMs": 955,
+          "confidence": 1.0
+        },
+        {
+          "text": " розетку",
+          "startMs": 970,
+          "endMs": 1420,
+          "timestampMs": 1195,
+          "confidence": 1.0
+        },
+        {
+          "text": " пальцами",
+          "startMs": 1420,
+          "endMs": 1930,
+          "timestampMs": 1675,
+          "confidence": 1.0
+        },
+        {
+          "text": " или",
+          "startMs": 1930,
+          "endMs": 2110,
+          "timestampMs": 2020,
+          "confidence": 1.0
+        },
+        {
+          "text": " предметами.",
+          "startMs": 2110,
+          "endMs": 2680,
+          "timestampMs": 2395,
+          "confidence": 1.0
+        },
+        {
+          "text": " И",
+          "startMs": 2800,
+          "endMs": 2920,
+          "timestampMs": 2860,
+          "confidence": 1.0
+        },
+        {
+          "text": " не",
+          "startMs": 2920,
+          "endMs": 3070,
+          "timestampMs": 2995,
+          "confidence": 1.0
+        },
+        {
+          "text": " проверяй",
+          "startMs": 3070,
+          "endMs": 3520,
+          "timestampMs": 3295,
+          "confidence": 1.0
+        },
+        {
+          "text": " электричество",
+          "startMs": 3520,
+          "endMs": 4210,
+          "timestampMs": 3865,
+          "confidence": 1.0
+        },
+        {
+          "text": " на",
+          "startMs": 4210,
+          "endMs": 4300,
+          "timestampMs": 4255,
+          "confidence": 1.0
+        },
+        {
+          "text": " себе.",
+          "startMs": 4300,
+          "endMs": 4690,
+          "timestampMs": 4495,
+          "confidence": 1.0
+        }
+      ],
+      "pages": [
+        {
+          "words": [
+            {
+              "text": "Поэтому",
+              "startMs": 220,
+              "endMs": 640,
+              "timestampMs": 430,
+              "confidence": 1.0
+            },
+            {
+              "text": " не",
+              "startMs": 640,
+              "endMs": 730,
+              "timestampMs": 685,
+              "confidence": 1.0
+            },
+            {
+              "text": " лезь",
+              "startMs": 730,
+              "endMs": 940,
+              "timestampMs": 835,
+              "confidence": 1.0
+            },
+            {
+              "text": " в",
+              "startMs": 940,
+              "endMs": 970,
+              "timestampMs": 955,
+              "confidence": 1.0
+            }
+          ],
+          "startMs": 220,
+          "endMs": 970
+        },
+        {
+          "words": [
+            {
+              "text": " розетку",
+              "startMs": 970,
+              "endMs": 1420,
+              "timestampMs": 1195,
+              "confidence": 1.0
+            },
+            {
+              "text": " пальцами",
+              "startMs": 1420,
+              "endMs": 1930,
+              "timestampMs": 1675,
+              "confidence": 1.0
+            },
+            {
+              "text": " или",
+              "startMs": 1930,
+              "endMs": 2110,
+              "timestampMs": 2020,
+              "confidence": 1.0
+            },
+            {
+              "text": " предметами.",
+              "startMs": 2110,
+              "endMs": 2680,
+              "timestampMs": 2395,
+              "confidence": 1.0
+            }
+          ],
+          "startMs": 970,
+          "endMs": 2800
+        },
+        {
+          "words": [
+            {
+              "text": " И",
+              "startMs": 2800,
+              "endMs": 2920,
+              "timestampMs": 2860,
+              "confidence": 1.0
+            },
+            {
+              "text": " не",
+              "startMs": 2920,
+              "endMs": 3070,
+              "timestampMs": 2995,
+              "confidence": 1.0
+            },
+            {
+              "text": " проверяй",
+              "startMs": 3070,
+              "endMs": 3520,
+              "timestampMs": 3295,
+              "confidence": 1.0
+            }
+          ],
+          "startMs": 2800,
+          "endMs": 3520
+        },
+        {
+          "words": [
+            {
+              "text": " электричество",
+              "startMs": 3520,
+              "endMs": 4210,
+              "timestampMs": 3865,
+              "confidence": 1.0
+            },
+            {
+              "text": " на",
+              "startMs": 4210,
+              "endMs": 4300,
+              "timestampMs": 4255,
+              "confidence": 1.0
+            },
+            {
+              "text": " себе.",
+              "startMs": 4300,
+              "endMs": 4690,
+              "timestampMs": 4495,
+              "confidence": 1.0
+            }
+          ],
+          "startMs": 3520,
+          "endMs": 4840
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "from": 1015,
+      "duration": 127,
+      "speechStart": 0.22,
+      "speechDuration": 3.2034920634920634,
+      "text": "Подписывайся на канал Фактура. Удивительное — простыми словами.",
+      "captions": [
+        {
+          "text": "Подписывайся",
+          "startMs": 220,
+          "endMs": 790,
+          "timestampMs": 505,
+          "confidence": 1.0
+        },
+        {
+          "text": " на",
+          "startMs": 790,
+          "endMs": 880,
+          "timestampMs": 835,
+          "confidence": 1.0
+        },
+        {
+          "text": " канал",
+          "startMs": 880,
+          "endMs": 1180,
+          "timestampMs": 1030,
+          "confidence": 1.0
+        },
+        {
+          "text": " Фактура.",
+          "startMs": 1180,
+          "endMs": 1630,
+          "timestampMs": 1405,
+          "confidence": 1.0
+        },
+        {
+          "text": " Удивительное",
+          "startMs": 1690,
+          "endMs": 2290,
+          "timestampMs": 1990,
+          "confidence": 1.0
+        },
+        {
+          "text": " простыми",
+          "startMs": 2320,
+          "endMs": 2770,
+          "timestampMs": 2545,
+          "confidence": 1.0
+        },
+        {
+          "text": " словами.",
+          "startMs": 2770,
+          "endMs": 3280,
+          "timestampMs": 3025,
+          "confidence": 1.0
+        }
+      ],
+      "pages": [
+        {
+          "words": [
+            {
+              "text": "Подписывайся",
+              "startMs": 220,
+              "endMs": 790,
+              "timestampMs": 505,
+              "confidence": 1.0
+            },
+            {
+              "text": " на",
+              "startMs": 790,
+              "endMs": 880,
+              "timestampMs": 835,
+              "confidence": 1.0
+            },
+            {
+              "text": " канал",
+              "startMs": 880,
+              "endMs": 1180,
+              "timestampMs": 1030,
+              "confidence": 1.0
+            },
+            {
+              "text": " Фактура.",
+              "startMs": 1180,
+              "endMs": 1630,
+              "timestampMs": 1405,
+              "confidence": 1.0
+            }
+          ],
+          "startMs": 220,
+          "endMs": 1690
+        },
+        {
+          "words": [
+            {
+              "text": " Удивительное",
+              "startMs": 1690,
+              "endMs": 2290,
+              "timestampMs": 1990,
+              "confidence": 1.0
+            },
+            {
+              "text": " простыми",
+              "startMs": 2320,
+              "endMs": 2770,
+              "timestampMs": 2545,
+              "confidence": 1.0
+            },
+            {
+              "text": " словами.",
+              "startMs": 2770,
+              "endMs": 3280,
+              "timestampMs": 3025,
+              "confidence": 1.0
+            }
+          ],
+          "startMs": 1690,
+          "endMs": 3430
+        }
+      ]
+    }
+  ]
+}

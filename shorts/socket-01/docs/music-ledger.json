@@ -1,0 +1,25 @@
+{
+  "rule": "Every new short gets a different background MUSIC track; visual style and approved voice stay unchanged. Do not reuse prior tracks.",
+  "tracks": [
+    {
+      "episode": "Лифт — почему меняются показания весов",
+      "status": "used",
+      "source": "Original Sound generation",
+      "sha256": "da0dfde137fff5f48dd70345d677428b96d9df40af6f385815bf77523726f82c",
+      "direction": "Minimal electronic104BPM, soft plucky synth, muted bass, sparse percussion",
+      "original_file": "shorts/elevator-01/public/audio/background-original.wav"
+    },
+    {
+      "episode": "Почему опасно лезть в розетку — v2",
+      "status": "selected for revised episode",
+      "source": "New original Sound generation",
+      "sha256": "ec99b9cbc533dc0723be9ae453a700d099fd7975a34610bc990c3d449739bec6",
+      "direction": "Minimal chamber-cinematic96BPM: pizzicato strings, felt piano, bass clarinet, light wooden percussion",
+      "original_file": "shorts/socket-01/audio-originals/background-v2.wav",
+      "duration_seconds": 38.1
+    }
+  ],
+  "superseded": {
+    "socket_v1": "Reused elevator track; superseded by user request for different music."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "duration_seconds": 38.06666666666667,
+  "voice": "Approved VoiceStudio Dmitri, same model and speed1.0; marked synthetic",
+  "music": "New original Sound instrumental v2: chamber-cinematic pizzicato strings/felt piano/bass clarinet; independent from elevator music; normalized bed and speech ducking",
+  "sfx_cues": [
+    {
+      "kind": "whoosh",
+      "source": "Freesound fs789840 CC0",
+      "target_peak_seconds": 4.6,
+      "placed_seconds": 4.405
+    },
+    {
+      "kind": "whoosh",
+      "source": "Freesound fs789840 CC0",
+      "target_peak_seconds": 9.566666666666666,
+      "placed_seconds": 9.371666666666666
+    },
+    {
+      "kind": "whoosh",
+      "source": "Freesound fs789840 CC0",
+      "target_peak_seconds": 15.433333333333334,
+      "placed_seconds": 15.238333333333333
+    },
+    {
+      "kind": "whoosh",
+      "source": "Freesound fs789840 CC0",
+      "target_peak_seconds": 19.233333333333334,
+      "placed_seconds": 19.038333333333334
+    },
+    {
+      "kind": "whoosh",
+      "source": "Freesound fs789840 CC0",
+      "target_peak_seconds": 28.6,
+      "placed_seconds": 28.405
+    },
+    {
+      "kind": "whoosh",
+      "source": "Freesound fs789840 CC0",
+      "target_peak_seconds": 33.833333333333336,
+      "placed_seconds": 33.638333333333335
+    },
+    {
+      "kind": "diagram arrival",
+      "source": "fs:388958 CC0",
+      "target_peak_frame": 158,
+      "target_peak_seconds": 5.266666666666667,
+      "source_peak_seconds": 0.085,
+      "placed_seconds": 5.181666666666667,
+      "sample_peak_target_dbfs": -18.5
+    },
+    {
+      "kind": "diagram arrival",
+      "source": "fs:388958 CC0",
+      "target_peak_frame": 291,
+      "target_peak_seconds": 9.7,
+      "source_peak_seconds": 0.085,
+      "placed_seconds": 9.615,
+      "sample_peak_target_dbfs": -18.5
+    },
+    {
+      "kind": "diagram arrival",
+      "source": "fs:388958 CC0",
+      "target_peak_frame": 733,
+      "target_peak_seconds": 24.433333333333334,
+      "source_peak_seconds": 0.085,
+      "placed_seconds": 24.348333333333333,
+      "sample_peak_target_dbfs": -18.5
+    },
+    {
+      "kind": "circuit packet accent",
+      "source": "fs:388958 CC0",
+      "target_peak_frame": 186,
+      "target_peak_seconds": 6.2,
+      "source_peak_seconds": 0.085,
+      "placed_seconds": 6.115,
+      "sample_peak_target_dbfs": -23
+    },
+    {
+      "kind": "circuit packet accent",
+      "source": "fs:388958 CC0",
+      "target_peak_frame": 209,
+      "target_peak_seconds": 6.966666666666667,
+      "source_peak_seconds": 0.085,
+      "placed_seconds": 6.881666666666667,
+      "sample_peak_target_dbfs": -23
+    },
+    {
+      "kind": "circuit packet accent",
+      "source": "fs:388958 CC0",
+      "target_peak_frame": 232,
+      "target_peak_seconds": 7.733333333333333,
+      "source_peak_seconds": 0.085,
+      "placed_seconds": 7.648333333333333,
+      "sample_peak_target_dbfs": -23
+    },
+    {
+      "kind": "heart expansion pulse",
+      "source": "fs:784658 CC0",
+      "target_peak_frame": 472,
+      "target_peak_seconds": 15.733333333333333,
+      "source_peak_seconds": 0.035,
+      "placed_seconds": 15.698333333333334,
+      "sample_peak_target_dbfs": -18
+    },
+    {
+      "kind": "heart expansion pulse",
+      "source": "fs:784658 CC0",
+      "target_peak_frame": 507,
+      "target_peak_seconds": 16.9,
+      "source_peak_seconds": 0.035,
+      "placed_seconds": 16.865,
+      "sample_peak_target_dbfs": -18
+    },
+    {
+      "kind": "heart expansion pulse",
+      "source": "fs:784658 CC0",
+      "target_peak_frame": 542,
+      "target_peak_seconds": 18.066666666666666,
+      "source_peak_seconds": 0.035,
+      "placed_seconds": 18.031666666666666,
+      "sample_peak_target_dbfs": -18
+    }
+  ],
+  "gain": 1.0,
+  "levels": {
+    "voice": {
+      "peak_dbfs": -4.4807336077900635,
+      "rms_dbfs": -22.10898807832336
+    },
+    "sfx": {
+      "peak_dbfs": -17.658342383585733,
+      "rms_dbfs": -42.723287898699915
+    },
+    "music": {
+      "peak_dbfs": -12.998917925863719,
+      "rms_dbfs": -30.7623450010548
+    },
+    "full": {
+      "peak_dbfs": -4.346909630708108,
+      "rms_dbfs": -21.523778451977627
+    }
+  },
+  "listening": "No listening claim; technical decoding and levels checked."
+}

@@ -1,0 +1,13 @@
+{
+  "synthetic": true,
+  "repository": "https://github.com/debpalash/VoiceStudio",
+  "commit": "b1fb85d833891b7786f6c81ba93f24960cab3f0d",
+  "adapter": "services.tts_backend.SherpaOnnxBackend",
+  "runtime": "sherpa-onnx==1.13.3",
+  "voice": "vits-piper-ru_RU-dmitri-medium",
+  "language": "ru-RU",
+  "voice_model_card": "# Model card for dmitri (medium)\n\n* Language: ru_RU (Russian, Russia)\n* Speakers: 1\n* Quality: medium\n* Samplerate: 22,050Hz\n\n## Dataset\n\n* URL: https://github.com/NabuCasa/voice-datasets\n* License: CC0\n\n## Training\n\nFinetuned from U.S. English lessac voice (medium quality).\n",
+  "duration_seconds": 35.4,
+  "processing": "VoiceStudio mark_synthetic; edge silence trimming; pauses; FFmpeg loudness normalization",
+  "alignment": "Local Vosk, constrained by the exact authored script, matching and interpolation for missing words."
+}

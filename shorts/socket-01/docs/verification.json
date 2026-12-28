@@ -1,0 +1,52 @@
+{
+  "output": "/workspace/faktura/shorts/socket-01/faktura-socket.mp4",
+  "bytes": 5754417,
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "start_time": "0.000000",
+        "duration": "38.066667",
+        "nb_frames": "1142",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "start_time": "0.000000",
+        "duration": "38.066000",
+        "nb_frames": "1786"
+      }
+    ],
+    "format": {
+      "duration": "38.066667"
+    }
+  },
+  "decode_passed": true,
+  "audio_peak_dbfs": -4.660725590136369,
+  "audio_rms_dbfs": -21.633644198051876,
+  "aac_timing_offsets_seconds": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "intro_sample_seconds": 4.6,
+  "emotions_sample_seconds": 8,
+  "mascot": "Same approved geometry plus expression rig; source v1 retained",
+  "voice": "Same approved VoiceStudio Dmitri atspeed1.0; marked synthetic; no provider/model change",
+  "music": "Previously approved original Sound instrumental reused and edited",
+  "listening": "Not auditioned; no listening quality claims.",
+  "no_music_variant": {
+    "file": "faktura-socket-no-music.mp4",
+    "retains": "voice and SFX",
+    "decode_passed": true,
+    "picture_stream_identical": true
+  }
+}

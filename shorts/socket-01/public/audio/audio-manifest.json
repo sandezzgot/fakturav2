@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "fs:789840",
+      "title": "Whoosh Short",
+      "author": "FartCTO",
+      "duration_seconds": 0.53,
+      "preview_url": "https://cdn.freesound.org/previews/789/789840_16960853-hq.mp3",
+      "downloads": 1211,
+      "page_url": "https://freesound.org/people/FartCTO/sounds/789840/",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "license": "CC0-1.0",
+      "description": "Short Whoosh Wind Sound",
+      "rating": 4.7,
+      "rating_count": 30,
+      "provider": "freesound",
+      "file": "fs-789840.mp3",
+      "sha256": "0bcd40ab413b1da8743c6fba547f7176437cda8be46d20083ed5b076cec6d5e6",
+      "download_url": "https://cdn.freesound.org/previews/789/789840_16960853-hq.mp3",
+      "download_kind": "mp3-preview-hq",
+      "is_preview": true,
+      "downloaded_at": "2026-12-28T04:58:19.372083+00:00",
+      "license_checked_at": "2026-12-28T04:58:19.372093+00:00",
+      "changes": [],
+      "analysis": {
+        "codec": "mp3",
+        "sample_rate": 48000,
+        "channels": 2,
+        "duration_seconds": 0.53,
+        "sample_peak_dbfs": -2.374,
+        "rms_dbfs": -18.903,
+        "energy_window_seconds": 0.01,
+        "energy_peak_seconds": 0.195,
+        "active_start_seconds": 0.02,
+        "active_end_seconds": 0.53,
+        "activity_threshold_db_below_peak_rms": -40
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+Independent v5 final review — PASS for requested delta; no blocker found.
+Reviewed final faktura-elevator-v5.mp4, source Reel.tsx/Root.tsx, README-v5.md, verification-v5.json, final-review.md and aesthetic-rules.md.
+
+F1 ✓ Reaction close-up overlay removal implemented: source suppresses mode2 headline and all shot2 spoken captions. Final samples205,305,320 have no removed headline/word captions; upper region is clear. Framed ВЕСЫ counter is retained during its normal entrance/exit, visible305 (65.0кг), and preview260 (74.9кг). Its normal fade at the shot endpoints remains.
+B1 ✓ Boundary samples204/205 and320/321 show intentional shot cuts, without corrupted frames or stray removed words. Endcard begins1062 after original1061; first card frame is background before animated entrance, with text clearly readable1070–1139.
+B3/R1 ✓ Endcard reads «Подписывайся / на канал / ФАКТУРА», with ample margins and over1s settled hold (source entrance16f in78f card).
+V1/Q2 ✓ Gray elevator, low-poly character, dark counter, orange emphasis and clean Manrope typography remain coherent in inspected frames. Final card text edges are clean and unclipped.
+Q technical ✓ Independent ffprobe confirms H.2641080×1920,30fps,1140frames/38.000s; stereo AAC48kHz38.000s. Independent full video/audio decode completed without errors.
+A technical ✓ Final AAC track is present; independent volumedetect finds max−3.6dBFS, without clipping. Production verification records three AAC timing offsets0.0s; these offsets were inspected, not independently remeasured.
+D2 ✓ No private data evident in inspected final frames.
+
+Must fix: none identified in requested delta.
+Suggestions: none required.
+Unable to verify: no auditory playback was available, so voice intelligibility, music/SFX audibility, subjective mix quality and precise perceptual sync are not claimed. Full earlier creative brief, gallery demo/variant references and original all-shot keyframe set were not supplied to this delta review; broader P/S compliance and unchanged spring-return movement were not independently recertified. The source and provenance documentation identify reused Sound music/CC0 SFX; licenses were not independently audited here. Only the requested music version is reviewed, consistent with the user's explicit selection.

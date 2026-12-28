@@ -1,0 +1,16 @@
+{
+  "faktura-youtube-banner-2560x1440.png": {
+    "dimensions": {
+      "width": 2560,
+      "height": 1440
+    },
+    "bytes": 1809944
+  },
+  "faktura-avatar-1024.png": {
+    "dimensions": {
+      "width": 1024,
+      "height": 1024
+    },
+    "bytes": 1037577
+  }
+}

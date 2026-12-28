@@ -1,0 +1,58 @@
+Independent final review — 2026-12-28
+Scope: autonomous continuation of approved Russian educational Short; latest requested intro approach supersedes earlier no-approach brief. Reviewed source, brief/storyboard/facts, approved mascot image and original mascot source; decoded actual faktura-socket.mp4; full timeline sampled at 1fps; preview intro sampled at5fps and emotion sample at2fps; exact final frames137/138/139,375,645,785,1141 and supplied intro30/65/84/110 examined. No listening claim.
+
+P1 ✓ Topic and audience goal clear: explain danger of electrical contact and discourage self-testing.
+P2 ✓ Priority educational points appear in eight scenes.
+P3 ✓ No unsupported numerical threshold or claim that dry skin makes contact safe. OSHA source supports stated effects; bars are qualitative.
+P4 ✓ Approved mascot, Dmitri voice provenance, gray/orange/Manrope, clean word captions and expressions are implemented.
+F1 ✓ Current path, nerves/muscles, heart/breathing, involuntary grip, wet skin and prevention each have distinct illustration.
+F2 ✓ Internal duplicate labels fixed (f212 and f375); scenes provide different information.
+F3 ✓ Illustrations are comprehensible schematics. Socket reach freezes with STOP and withdraws; no visible insertion, shock or injury. Occlusion prevents verifying a visible air gap from projection alone.
+V1 ✓ Approved color/font/low-poly mascot identity retained. Source comparison confirms core hair/head/body geometry retained.
+V2 ✓ Reach/push/freeze/reaction and restrained camera movement evident across decoded intro samples.
+V3/V4 ✓ No unrelated neon, ink or heavy glow style observed.
+S1–S6 — Exact Gallery variant fidelity cannot be verified: full selected variant mapping and corresponding reference sample not supplied. No fidelity claim made.
+B1/B2 ✓ Eight-scene sequence matches storyboard; updated intro is requested. 38.0667s,1142frames.
+B3 ✓ CTA heading is held several seconds; last f1141 retains clean smiling mascot and CTA. Group-assembly hold not applicable.
+B4 ✓ Latest reach introduction documented by parent as explicit user request.
+D1/D2/D5 ✓ Educational illustration and authored data; no personal/secret/customer data detected in visible frames.
+D3/D4 — Existing product screenshots not applicable; local font and rendered graphics loaded.
+A1 ~ Technical levels pass: verification.json final peak−4.66dBFS/RMS−21.63. Music/voice balance and timbral suitability not auditioned.
+A2/A3/A9 ~ Cues declared in audio-mix; verification reports three output offset probes at0s. Actual perceptual SFX/beat alignment cannot be certified without listening; no strong beat-sync requirement documented.
+A4 — Trailer riser/impact climax not adopted; not applicable.
+A5 ✓ Audio is premixed to fixed duration; no unbounded Remotion sample tail.
+A6/A7 ? SFX audibility and real-material timbre not auditioned.
+A8 ✓ faktura-socket-no-music.mp4 delivered with narration/SFX. Independent FFmpeg video stream SHA256 hashes match the BGM version; full no-BGM decode passed. Emotion sample remains intentionally silent.
+A10 ~ Reused approved Freesound CC0 source fs789840 declared. Complete original attribution/hash provenance not independently revalidated in this review.
+Q technical ✓ Full FFmpeg decode succeeded; H2641080×1920/30fps, AAC48k stereo; no truncation/corrupt frame observed.
+
+Aesthetic rules, individually assessed:
+R1 ✓ Headings/CTA settle and remain legible for seconds.
+R2 ✓ Eased entrance; no bulk sequence requiring acceleration/hold.
+R3 ✓ Intro arc4.6s; main explanatory scenes approximately4–6s.
+R4 ✓ No repeated whole-frame beat pump seen in samples/source.
+Q1 — Product-page replication not applicable.
+Q2 ✓ Text overlays remain sharp; no perspective UI texture. Low-poly shading intentional.
+Q3 ✓ No noise-driven shake in source/sample progression.
+Q4 ✓ No glint/sweep clutter.
+Q5 ✓ Opening centers boy/socket interaction.
+Q6 ✓ Informational diagrams presented frontally; intro closeup crop intentional.
+Q7/Q8 — Product asset orbit/family montage rules not applicable to this educational direction.
+Q9/Q10 — Product layout insertion/document mockup rules not applicable.
+Q11 ~ Narration captions large and improved safe margins (f375,645). Auxiliary nerve footer f375 has effective visible capital height approximately27px, below32px rule; optional label should be enlarged or removed. Other diagram labels readable. Intro closeup shows an inset scene boundary cropping hair at y380; intentional but visually less polished than full-height camera framing.
+S1 ? Not auditioned; cannot certify genre/timbre.
+S2 ✓ Cue table declares sources/target times/placement.
+S3 ~ Final timeline/source and audio duration agree; exact SFX sound perception unverified.
+S4/S5 ~ Fixed mix and output probe documentation present; no claim to heard result.
+C1 ✓ Narration/captions cover explanatory animation scenes.
+C2 — Product feature tagline convention not applicable; CTA concrete.
+C3 — 3D annotation convention not applicable to screen-space educational headings.
+P1 ✓ Actual final decoded and inspected independently.
+P2 ~ Reference identity source inspected; exact Gallery motion breakdown not supplied.
+P3 — No ambiguous feedback investigated by this reviewer.
+P4 ✓ Distinct educational points mapped to scenes.
+
+Must finish: none identified in picture/container/delivery checks.
+Suggested optimization: enlarge/remove nerve-footer label f375; smoother full-height intro framing if revising composition later. These are not picture blockers.
+Cannot verify: audio listening qualities/pronunciation/caption phonetic onset accuracy; exact Gallery variant fidelity; full reused SFX license/hash chain.
+Conclusion: picture, container and two-version delivery technical pass, with the unverifiable listening/reference limits above. Emotion sample clearly distinguishes curiosity/concern/sadness/joy with head, eyes, brows and arms; no audio expected there.

@@ -1,0 +1,17 @@
+node_modules/
+build/
+dist/
+.remotion/
+.cache/
+__pycache__/
+*.pyc
+*.log
+.env
+.env.*
+!.env.example
+*.dat
+.DS_Store
+Thumbs.db
+# New renders remain local; approved exports are stored in exports/.
+shorts/**/*.mp4
+!mascot/mascot-emotions.mp4

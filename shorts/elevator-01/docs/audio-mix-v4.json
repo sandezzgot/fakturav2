@@ -1,0 +1,118 @@
+{
+  "duration_seconds": 35.4,
+  "sample_rate": 48000,
+  "bgm_source": "Original Sound generation; background-original.wav preserved with matching continuation privately",
+  "bgm_gain_before_ducking": 1.35,
+  "bgm_speech_gain": 0.52,
+  "global_gain": 1.0,
+  "source_audio_offset_seconds": 0,
+  "mux_priming": "Final ffmpeg AAC mux verified separately by decode correlation",
+  "cues": [
+    {
+      "source": "fs:789840",
+      "label": "Переход к ракурсу 2",
+      "target_peak_seconds": 3.4,
+      "source_peak_seconds": 0.195,
+      "placed_seconds": 3.205,
+      "target_sample_peak_dbfs": -22
+    },
+    {
+      "source": "fs:789840",
+      "label": "Переход к ракурсу 3",
+      "target_peak_seconds": 6.833333333333333,
+      "source_peak_seconds": 0.195,
+      "placed_seconds": 6.638333333333334,
+      "target_sample_peak_dbfs": -20
+    },
+    {
+      "source": "fs:789840",
+      "label": "Переход к ракурсу 4",
+      "target_peak_seconds": 10.7,
+      "source_peak_seconds": 0.195,
+      "placed_seconds": 10.505,
+      "target_sample_peak_dbfs": -22
+    },
+    {
+      "source": "fs:789840",
+      "label": "Переход к ракурсу 5",
+      "target_peak_seconds": 16.366666666666667,
+      "source_peak_seconds": 0.195,
+      "placed_seconds": 16.171666666666667,
+      "target_sample_peak_dbfs": -22
+    },
+    {
+      "source": "fs:789840",
+      "label": "Переход к ракурсу 7",
+      "target_peak_seconds": 26.366666666666667,
+      "source_peak_seconds": 0.195,
+      "placed_seconds": 26.171666666666667,
+      "target_sample_peak_dbfs": -22
+    },
+    {
+      "source": "fs:789840",
+      "label": "Переход к ракурсу 8",
+      "target_peak_seconds": 30.6,
+      "source_peak_seconds": 0.195,
+      "placed_seconds": 30.405,
+      "target_sample_peak_dbfs": -20
+    },
+    {
+      "source": "fs:323374",
+      "label": "Плата и крышка достигли разнесённого положения",
+      "target_peak_seconds": 12.933333333333334,
+      "source_peak_seconds": 0.325,
+      "placed_seconds": 12.608333333333333,
+      "target_sample_peak_dbfs": -19
+    },
+    {
+      "source": "fs:323374",
+      "label": "Крышка вернулась на основание",
+      "target_peak_seconds": 15.366666666666667,
+      "source_peak_seconds": 0.325,
+      "placed_seconds": 15.041666666666666,
+      "target_sample_peak_dbfs": -17
+    }
+  ],
+  "levels": {
+    "voice": {
+      "peak_dbfs": -4.509933488663881,
+      "rms_dbfs": -21.398491149494912
+    },
+    "sfx": {
+      "peak_dbfs": -16.877440402343808,
+      "rms_dbfs": -42.087501981070126
+    },
+    "music": {
+      "peak_dbfs": -12.374066387046248,
+      "rms_dbfs": -30.02003184219033
+    },
+    "full": {
+      "peak_dbfs": -3.4473966570826944,
+      "rms_dbfs": -20.817136537525208
+    },
+    "without_music": {
+      "peak_dbfs": -4.174481768664845,
+      "rms_dbfs": -21.365669185059378
+    }
+  },
+  "listening": "Not auditioned: current model cannot perceive audio. Technical decoding, levels and cue timing checked; no listening quality claims.",
+  "aac_probe": {
+    "codec": "ffmpeg native AAC 192k 48k stereo, MP4 edit-list compensation",
+    "checks": [
+      {
+        "probe_seconds": 3.4,
+        "decoded_lag_seconds": 0.0
+      },
+      {
+        "probe_seconds": 12.933333,
+        "decoded_lag_seconds": 0.0
+      },
+      {
+        "probe_seconds": 15.366667,
+        "decoded_lag_seconds": 0.0
+      }
+    ],
+    "max_absolute_lag_seconds": 0.0,
+    "decoder_peak_dbfs": -3.162882548272441
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "elevator-reel",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "studio": "remotion studio src/index.ts --port=3000 --no-open",
+    "render": "remotion render src/index.ts Elevator faktura-elevator.mp4 --concurrency=2 --gl=swangle"
+  },
+  "dependencies": {
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.551",
+    "@remotion/cli": "4.0.551",
+    "@remotion/three": "4.0.551",
+    "@react-three/fiber": "9.1.2",
+    "three": "0.177.0",
+    "@types/three": "0.177.0",
+    "typescript": "5.8.3",
+    "@types/react": "19.1.0"
+  }
+}

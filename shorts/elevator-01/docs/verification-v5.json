@@ -1,0 +1,50 @@
+{
+  "output": "/workspace/reel/faktura-elevator-v5.mp4",
+  "bytes": 9547473,
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "start_time": "0.000000",
+        "duration": "38.000000",
+        "nb_frames": "1140",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "start_time": "0.000000",
+        "duration": "38.000000",
+        "nb_frames": "1783"
+      }
+    ],
+    "format": {
+      "duration": "38.000000"
+    }
+  },
+  "decode_passed": true,
+  "audio_peak_dbfs": -3.596948169055011,
+  "aac_timing_offsets_seconds": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "removed_overlay_interval_frames": [
+    205,
+    320
+  ],
+  "endcard_interval_frames": [
+    1062,
+    1139
+  ],
+  "original_voice_preserved": true,
+  "music": "Existing original Sound track retained; endcard reuses a short passage with fades",
+  "listening": "No listening claim; decode, timing and levels verified"
+}
